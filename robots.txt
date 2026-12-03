@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://davidbot7.github.io/servicios/sitemap.xml
